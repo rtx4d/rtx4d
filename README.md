@@ -29,6 +29,9 @@
 | 8 | Xiaomi Black Shark | `shark` | sdm845 |
 | 9 | Xiaomi Mi MIX 3 | `perseus` | sdm845 |
 | 10 | ZTE Axon 9 Pro | `akershus` | sdm845 |
+| 11 | Meizu 16th | `m1882` | sdm845 |
+| 12 | Meizu 16th Plus | `m1892` | sdm845 |
+| 13 | Oppo Find X | `PAFM00` | sdm845 |
 
 ---
 
@@ -36,11 +39,9 @@
 
 | # | Device | Codename | Status |
 |:-:|:--|:--|:--|
-| 1 | ASUS Rog Phone | `ZS600KL` | no techpack, recovery booted |
-| 2 | HTC U12+ | `ime` | oss kernel not started |
-| 3 | Meizu 16th Plus | `m1892` | oss kernel not started |
-| 4 | Oppo Find X | `PAFM00` | booted on a10 fw, so many bugs |
-| 5 | Samsung W2019 | `lykanlte` | untouched |
+| 1 | ASUS Rog Phone | `ZS600KL` | WIP |
+| 2 | HTC U12+ | `ime` | WIP |
+| 3 | Samsung W2019 | `lykanlte` | untouched |
 ---
 
 ## 🎯 my funny project — **YNDXFuck**
